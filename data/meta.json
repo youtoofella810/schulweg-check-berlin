@@ -1,0 +1,26 @@
+{
+ "unfall_jahre": [
+  2023,
+  2024,
+  2025
+ ],
+ "polizei_jahr": "2025",
+ "radius_unfall_m": 300,
+ "radius_parken_m": 150,
+ "schulzeit_stunden": [
+  7,
+  8,
+  12,
+  13,
+  14,
+  15,
+  16
+ ],
+ "gewichte": {
+  "unf_schulzeit_fuss_rad": 0.4,
+  "unf_schwer": 0.2,
+  "pol_kind": 0.2,
+  "parkplaetze": 0.2
+ },
+ "anzahl_schulen": 805
+}
