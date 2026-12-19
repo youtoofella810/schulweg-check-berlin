@@ -5,8 +5,10 @@
   2025
  ],
  "polizei_jahr": "2025",
- "radius_unfall_m": 300,
- "radius_parken_m": 150,
+ "gehtempo_kmh": 4,
+ "max_min": 15,
+ "standard_min": 10,
+ "park_min": 3,
  "schulzeit_stunden": [
   7,
   8,
@@ -19,8 +21,10 @@
  "gewichte": {
   "unf_schulzeit_fuss_rad": 0.4,
   "unf_schwer": 0.2,
-  "pol_kind": 0.2,
+  "kinder_unf": 0.2,
   "parkplaetze": 0.2
  },
- "anzahl_schulen": 805
+ "anzahl_schulen": 805,
+ "kinder_unf_verortet": 356,
+ "kinder_unf_nur_strasse": 520
 }

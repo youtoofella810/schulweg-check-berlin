@@ -11,6 +11,9 @@ WFS="SERVICE=WFS&VERSION=2.0.0&REQUEST=GetFeature&OUTPUTFORMAT=application/json&
 curl -sSfL "https://gdi.berlin.de/services/wfs/schulen?$WFS&TYPENAMES=schulen:schulen" -o schulen.json
 curl -sSfL "https://gdi.berlin.de/services/wfs/schulen?$WFS&TYPENAMES=schulen:schulen_esb" -o esb.json
 
+# Fußgängernetz (Geoportal Berlin, dl-de/zero-2-0) – walking network for travel-time catchments
+curl -sSfL "https://gdi.berlin.de/services/wfs/fussgaengernetz?$WFS&TYPENAMES=fussgaengernetz:b_strassenelemente&PROPERTYNAME=von_vp,bis_vp,laenge,el_art,el_lage,str_name,strklasse,geom" -o fgn.json
+
 # Parken im Straßenraum / Parkraumkartierung (Geoportal Berlin, dl-de/by-2-0)
 curl -sSfL "https://gdi.berlin.de/services/wfs/parkplaetze?$WFS&TYPENAMES=parkplaetze:parkplaetze" -o pp_parkplaetze.json
 curl -sSfL "https://gdi.berlin.de/services/wfs/parkplaetze?$WFS&TYPENAMES=parkplaetze:parkplaetze_aussen" -o pp_parkplaetze_aussen.json
